@@ -1,0 +1,121 @@
+/* Общий стиль страницы */
+body {
+    font-family: 'Press Start 2P', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center; /* Центрирование по горизонтали */
+    align-items: center; /* Центрирование по вертикали */
+    height: 100vh; /* Высота экрана */
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); /* Градиент фона */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    animation: gradientShift 15s ease infinite; /* Анимация плавного перехода между цветами */
+}
+
+/* Анимация фона */
+@keyframes gradientShift {
+    0% {
+        background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    }
+    50% {
+        background: linear-gradient(135deg, #2c3e50, #f39c12, #e74c3c);
+    }
+    100% {
+        background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    }
+}
+
+/* Заголовок */
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #76b041;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 0;
+}
+
+/* Стили для формы */
+form {
+    background-color: rgba(0, 0, 0, 0.7); /* Полупрозрачный фон */
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px; /* Максимальная ширина формы */
+    text-align: left;
+    border: 2px solid #76b041;
+    margin: 0 auto; /* Центрирование формы по горизонтали */
+}
+
+/* Стилизация выпадающих списков */
+select {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #222;
+    border: 2px solid #76b041;
+    color: white;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Стилизация кнопки */
+button {
+    padding: 12px 30px;
+    background-color: #76b041;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #6fa937;
+}
+
+button:active {
+    background-color: #5a8f31;
+}
+
+/* Стили для результата */
+hr {
+    border: 1px solid #76b041;
+    width: 50%;
+    margin: 30px auto;
+}
+
+.result {
+    background-color: rgba(0, 0, 0, 0.7); /* Прозрачный фон */
+    padding: 20px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 500px;
+    text-align: left;
+    font-size: 18px;
+    color: white;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+    margin: 20px auto;
+}
+
+/* Плавные переходы для фона */
+body, form, button, select {
+    transition: background 1s ease-in-out, transform 0.3s ease;
+}
+
+/* Стилизация результата */
+h3 {
+    font-size: 24px;
+    color: #76b041;
+    margin-bottom: 10px;
+}
+
+/* Выравнивание формы и других элементов */
+input, select {
+    margin-bottom: 20px;
+}

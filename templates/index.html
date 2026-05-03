@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кино-рекомендатель</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h2>🎬 Рекомендация фильма</h2>
+
+    <form method="post">
+        <label>Настроение:</label><br>
+        <select name="mood">
+            <option value="отличное настроение">😊 Отличное</option>
+            <option value="грустное настроение">😢 Грустное</option>
+            <option value="нейтральное настроение">😐 Нейтральное</option>
+            <option value="взволнованное настроение">😲 Взволнованное</option>
+            <option value="усталое настроение">😴 Усталое</option>
+        </select>
+        <br><br>
+
+        <label>Жанр:</label><br>
+        <select name="genre">
+            <option value="любого жанра">Любой</option>
+            <option value="комедии">Комедия</option>
+            <option value="драмы">Драма</option>
+            <option value="фантастики">Фантастика</option>
+            <option value="триллера">Триллер</option>
+            <option value="боевика">Боевик</option>
+            <option value="ужасов">Ужасы</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Получить фильм</button>
+    </form>
+
+    <hr>
+
+    {% if recommendation %}
+        <h3>Рекомендация:</h3>
+        <p>{{ recommendation }}</p>
+    {% endif %}
+
+</body>
+</html>
